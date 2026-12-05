@@ -111,8 +111,7 @@
       "slug": "ceuta"
     }
   ],
-  "todayMatches": [],
-  "journeyMatches": [
+  "todayMatches": [
     {
       "id": "2505891",
       "date": "2026-12-05",
@@ -277,7 +276,9 @@
           }
         ]
       }
-    },
+    }
+  ],
+  "journeyMatches": [
     {
       "id": "2505887",
       "date": "2026-12-06",
