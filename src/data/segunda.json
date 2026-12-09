@@ -111,8 +111,421 @@
       "slug": "ceuta"
     }
   ],
-  "todayMatches": [],
+  "todayMatches": [
+    {
+      "id": "2505843",
+      "date": "2026-12-09",
+      "dateLabel": "Miércoles 09/12",
+      "time": "21:00",
+      "kickoffUtc": "2026-12-09T20:00:00+00:00",
+      "status": "NS",
+      "home": "Granada",
+      "away": "Tenerife",
+      "homeSlug": "granada",
+      "awaySlug": "tenerife",
+      "matchSlug": "granada-vs-tenerife-2026-12-09",
+      "homeScore": null,
+      "awayScore": null,
+      "headToHead": {
+        "meetings": [
+          {
+            "date": "2025-12-04",
+            "home": "Tenerife",
+            "away": "Granada",
+            "homeSlug": "tenerife",
+            "awaySlug": "granada",
+            "homeScore": 0,
+            "awayScore": 1
+          },
+          {
+            "date": "2025-03-28",
+            "home": "Tenerife",
+            "away": "Granada",
+            "homeSlug": "tenerife",
+            "awaySlug": "granada",
+            "homeScore": 2,
+            "awayScore": 1
+          },
+          {
+            "date": "2024-10-19",
+            "home": "Granada",
+            "away": "Tenerife",
+            "homeSlug": "granada",
+            "awaySlug": "tenerife",
+            "homeScore": 4,
+            "awayScore": 0
+          },
+          {
+            "date": "2023-02-10",
+            "home": "Granada",
+            "away": "Tenerife",
+            "homeSlug": "granada",
+            "awaySlug": "tenerife",
+            "homeScore": 2,
+            "awayScore": 0
+          },
+          {
+            "date": "2022-10-16",
+            "home": "Tenerife",
+            "away": "Granada",
+            "homeSlug": "tenerife",
+            "awaySlug": "granada",
+            "homeScore": 2,
+            "awayScore": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "2505846",
+      "date": "2026-12-09",
+      "dateLabel": "Miércoles 09/12",
+      "time": "21:00",
+      "kickoffUtc": "2026-12-09T20:00:00+00:00",
+      "status": "NS",
+      "home": "Castellón",
+      "away": "Eibar",
+      "homeSlug": "castellon",
+      "awaySlug": "eibar",
+      "matchSlug": "castellon-vs-eibar-2026-12-09",
+      "homeScore": null,
+      "awayScore": null,
+      "headToHead": {
+        "meetings": [
+          {
+            "date": "2026-05-31",
+            "home": "Castellón",
+            "away": "Eibar",
+            "homeSlug": "castellon",
+            "awaySlug": "eibar",
+            "homeScore": 2,
+            "awayScore": 1
+          },
+          {
+            "date": "2025-10-12",
+            "home": "Eibar",
+            "away": "Castellón",
+            "homeSlug": "eibar",
+            "awaySlug": "castellon",
+            "homeScore": 0,
+            "awayScore": 0
+          },
+          {
+            "date": "2025-02-15",
+            "home": "Castellón",
+            "away": "Eibar",
+            "homeSlug": "castellon",
+            "awaySlug": "eibar",
+            "homeScore": 2,
+            "awayScore": 0
+          },
+          {
+            "date": "2024-08-17",
+            "home": "Eibar",
+            "away": "Castellón",
+            "homeSlug": "eibar",
+            "awaySlug": "castellon",
+            "homeScore": 1,
+            "awayScore": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "2505847",
+      "date": "2026-12-09",
+      "dateLabel": "Miércoles 09/12",
+      "time": "21:00",
+      "kickoffUtc": "2026-12-09T20:00:00+00:00",
+      "status": "NS",
+      "home": "Andorra",
+      "away": "Mallorca",
+      "homeSlug": "andorra",
+      "awaySlug": "mallorca",
+      "matchSlug": "andorra-vs-mallorca-2026-12-09",
+      "homeScore": null,
+      "awayScore": null,
+      "headToHead": {
+        "meetings": []
+      }
+    }
+  ],
   "journeyMatches": [
+    {
+      "id": "2505901",
+      "date": "2026-12-11",
+      "dateLabel": "Viernes 11/12",
+      "time": "20:30",
+      "kickoffUtc": "2026-12-11T19:30:00+00:00",
+      "status": "NS",
+      "home": "Almería",
+      "away": "Albacete",
+      "homeSlug": "almeria",
+      "awaySlug": "albacete",
+      "matchSlug": "almeria-vs-albacete-2026-12-11",
+      "homeScore": null,
+      "awayScore": null,
+      "headToHead": {
+        "meetings": [
+          {
+            "date": "2026-02-27",
+            "home": "Albacete",
+            "away": "Almería",
+            "homeSlug": "albacete",
+            "awaySlug": "almeria",
+            "homeScore": 1,
+            "awayScore": 1
+          },
+          {
+            "date": "2025-08-18",
+            "home": "Almería",
+            "away": "Albacete",
+            "homeSlug": "almeria",
+            "awaySlug": "albacete",
+            "homeScore": 4,
+            "awayScore": 4
+          },
+          {
+            "date": "2025-01-26",
+            "home": "Albacete",
+            "away": "Almería",
+            "homeSlug": "albacete",
+            "awaySlug": "almeria",
+            "homeScore": 2,
+            "awayScore": 1
+          },
+          {
+            "date": "2024-10-24",
+            "home": "Almería",
+            "away": "Albacete",
+            "homeSlug": "almeria",
+            "awaySlug": "albacete",
+            "homeScore": 3,
+            "awayScore": 1
+          },
+          {
+            "date": "2021-05-15",
+            "home": "Almería",
+            "away": "Albacete",
+            "homeSlug": "almeria",
+            "awaySlug": "albacete",
+            "homeScore": 1,
+            "awayScore": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "2505895",
+      "date": "2026-12-12",
+      "dateLabel": "Sábado 12/12",
+      "time": "14:00",
+      "kickoffUtc": "2026-12-12T13:00:00+00:00",
+      "status": "NS",
+      "home": "Leganés",
+      "away": "Ceuta",
+      "homeSlug": "leganes",
+      "awaySlug": "ceuta",
+      "matchSlug": "leganes-vs-ceuta-2026-12-12",
+      "homeScore": null,
+      "awayScore": null,
+      "headToHead": {
+        "meetings": [
+          {
+            "date": "2026-03-21",
+            "home": "Leganés",
+            "away": "AD Ceuta FC",
+            "homeSlug": "leganes",
+            "awaySlug": "ad-ceuta-fc",
+            "homeScore": 5,
+            "awayScore": 2
+          },
+          {
+            "date": "2025-11-16",
+            "home": "AD Ceuta FC",
+            "away": "Leganés",
+            "homeSlug": "ad-ceuta-fc",
+            "awaySlug": "leganes",
+            "homeScore": 1,
+            "awayScore": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "2505899",
+      "date": "2026-12-12",
+      "dateLabel": "Sábado 12/12",
+      "time": "18:30",
+      "kickoffUtc": "2026-12-12T17:30:00+00:00",
+      "status": "NS",
+      "home": "Oviedo",
+      "away": "Real Sociedad B",
+      "homeSlug": "oviedo",
+      "awaySlug": "real-sociedad-b",
+      "matchSlug": "oviedo-vs-real-sociedad-b-2026-12-12",
+      "homeScore": null,
+      "awayScore": null,
+      "headToHead": {
+        "meetings": [
+          {
+            "date": "2022-02-26",
+            "home": "Oviedo",
+            "away": "Real Sociedad B",
+            "homeSlug": "oviedo",
+            "awaySlug": "real-sociedad-b",
+            "homeScore": 0,
+            "awayScore": 1
+          },
+          {
+            "date": "2021-10-17",
+            "home": "Real Sociedad B",
+            "away": "Oviedo",
+            "homeSlug": "real-sociedad-b",
+            "awaySlug": "oviedo",
+            "homeScore": 1,
+            "awayScore": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "2505894",
+      "date": "2026-12-12",
+      "dateLabel": "Sábado 12/12",
+      "time": "21:00",
+      "kickoffUtc": "2026-12-12T20:00:00+00:00",
+      "status": "NS",
+      "home": "Las Palmas",
+      "away": "Celta B",
+      "homeSlug": "las-palmas",
+      "awaySlug": "celta-b",
+      "matchSlug": "las-palmas-vs-celta-b-2026-12-12",
+      "homeScore": null,
+      "awayScore": null,
+      "headToHead": {
+        "meetings": [
+          {
+            "date": "2024-10-05",
+            "home": "Las Palmas",
+            "away": "Celta Vigo",
+            "homeSlug": "las-palmas",
+            "awaySlug": "celta-vigo",
+            "homeScore": 0,
+            "awayScore": 1
+          },
+          {
+            "date": "2024-04-20",
+            "home": "Celta Vigo",
+            "away": "Las Palmas",
+            "homeSlug": "celta-vigo",
+            "awaySlug": "las-palmas",
+            "homeScore": 4,
+            "awayScore": 1
+          },
+          {
+            "date": "2023-10-02",
+            "home": "Las Palmas",
+            "away": "Celta Vigo",
+            "homeSlug": "las-palmas",
+            "awaySlug": "celta-vigo",
+            "homeScore": 2,
+            "awayScore": 1
+          },
+          {
+            "date": "2018-03-05",
+            "home": "Celta Vigo",
+            "away": "Las Palmas",
+            "homeSlug": "celta-vigo",
+            "awaySlug": "las-palmas",
+            "homeScore": 2,
+            "awayScore": 1
+          },
+          {
+            "date": "2017-10-16",
+            "home": "Las Palmas",
+            "away": "Celta Vigo",
+            "homeSlug": "las-palmas",
+            "awaySlug": "celta-vigo",
+            "homeScore": 2,
+            "awayScore": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "2505896",
+      "date": "2026-12-13",
+      "dateLabel": "Domingo 13/12",
+      "time": "14:00",
+      "kickoffUtc": "2026-12-13T13:00:00+00:00",
+      "status": "NS",
+      "home": "Eibar",
+      "away": "Real Sporting",
+      "homeSlug": "eibar",
+      "awaySlug": "real-sporting",
+      "matchSlug": "eibar-vs-real-sporting-2026-12-13",
+      "homeScore": null,
+      "awayScore": null,
+      "headToHead": {
+        "meetings": []
+      }
+    },
+    {
+      "id": "2505898",
+      "date": "2026-12-13",
+      "dateLabel": "Domingo 13/12",
+      "time": "16:15",
+      "kickoffUtc": "2026-12-13T15:15:00+00:00",
+      "status": "NS",
+      "home": "Granada",
+      "away": "Girona",
+      "homeSlug": "granada",
+      "awaySlug": "girona",
+      "matchSlug": "granada-vs-girona-2026-12-13",
+      "homeScore": null,
+      "awayScore": null,
+      "headToHead": {
+        "meetings": [
+          {
+            "date": "2024-05-24",
+            "home": "Girona",
+            "away": "Granada",
+            "homeSlug": "girona",
+            "awaySlug": "granada",
+            "homeScore": 7,
+            "awayScore": 0
+          },
+          {
+            "date": "2023-09-18",
+            "home": "Granada",
+            "away": "Girona",
+            "homeSlug": "granada",
+            "awaySlug": "girona",
+            "homeScore": 2,
+            "awayScore": 4
+          },
+          {
+            "date": "2011-03-01",
+            "home": "Girona",
+            "away": "Granada",
+            "homeSlug": "girona",
+            "awaySlug": "granada",
+            "homeScore": 2,
+            "awayScore": 0
+          },
+          {
+            "date": "2010-10-03",
+            "home": "Granada",
+            "away": "Girona",
+            "homeSlug": "granada",
+            "awaySlug": "girona",
+            "homeScore": 2,
+            "awayScore": 1
+          }
+        ]
+      }
+    },
     {
       "id": "2505894",
       "date": "2026-12-13",
@@ -215,21 +628,104 @@
       }
     },
     {
-      "id": "2505896",
+      "id": "2505897",
       "date": "2026-12-13",
       "dateLabel": "Domingo 13/12",
-      "time": "17:00",
-      "kickoffUtc": "2026-12-13T16:00:00+00:00",
+      "time": "18:30",
+      "kickoffUtc": "2026-12-13T17:30:00+00:00",
       "status": "NS",
-      "home": "Eibar",
-      "away": "Real Sporting",
-      "homeSlug": "eibar",
-      "awaySlug": "real-sporting",
-      "matchSlug": "eibar-vs-real-sporting-2026-12-13",
+      "home": "Córdoba",
+      "away": "Castellón",
+      "homeSlug": "cordoba",
+      "awaySlug": "castellon",
+      "matchSlug": "cordoba-vs-castellon-2026-12-13",
       "homeScore": null,
       "awayScore": null,
       "headToHead": {
-        "meetings": []
+        "meetings": [
+          {
+            "date": "2026-05-02",
+            "home": "Castellón",
+            "away": "Córdoba",
+            "homeSlug": "castellon",
+            "awaySlug": "cordoba",
+            "homeScore": 1,
+            "awayScore": 2
+          },
+          {
+            "date": "2025-09-05",
+            "home": "Córdoba",
+            "away": "Castellón",
+            "homeSlug": "cordoba",
+            "awaySlug": "castellon",
+            "homeScore": 2,
+            "awayScore": 1
+          },
+          {
+            "date": "2025-01-19",
+            "home": "Castellón",
+            "away": "Córdoba",
+            "homeSlug": "castellon",
+            "awaySlug": "cordoba",
+            "homeScore": 1,
+            "awayScore": 2
+          },
+          {
+            "date": "2024-11-10",
+            "home": "Córdoba",
+            "away": "Castellón",
+            "homeSlug": "cordoba",
+            "awaySlug": "castellon",
+            "homeScore": 2,
+            "awayScore": 2
+          },
+          {
+            "date": "2024-03-16",
+            "home": "Castellón",
+            "away": "Córdoba",
+            "homeSlug": "castellon",
+            "awaySlug": "cordoba",
+            "homeScore": 2,
+            "awayScore": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "2505904",
+      "date": "2026-12-14",
+      "dateLabel": "Lunes 14/12",
+      "time": "20:30",
+      "kickoffUtc": "2026-12-14T19:30:00+00:00",
+      "status": "NS",
+      "home": "Eldense",
+      "away": "Andorra",
+      "homeSlug": "eldense",
+      "awaySlug": "andorra",
+      "matchSlug": "eldense-vs-andorra-2026-12-14",
+      "homeScore": null,
+      "awayScore": null,
+      "headToHead": {
+        "meetings": [
+          {
+            "date": "2024-04-06",
+            "home": "Eldense",
+            "away": "Andorra",
+            "homeSlug": "eldense",
+            "awaySlug": "andorra",
+            "homeScore": 0,
+            "awayScore": 2
+          },
+          {
+            "date": "2023-11-12",
+            "home": "Andorra",
+            "away": "Eldense",
+            "homeSlug": "andorra",
+            "awaySlug": "eldense",
+            "homeScore": 1,
+            "awayScore": 3
+          }
+        ]
       }
     }
   ],
