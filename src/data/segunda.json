@@ -131,6 +131,24 @@
       }
     },
     {
+      "id": "2505915",
+      "date": "2026-12-19",
+      "dateLabel": "Sábado 19/12",
+      "time": "16:15",
+      "kickoffUtc": "2026-12-19T15:15:00+00:00",
+      "status": "1H",
+      "home": "Ceuta",
+      "away": "Eibar",
+      "homeSlug": "ceuta",
+      "awaySlug": "eibar",
+      "matchSlug": "ceuta-vs-eibar-2026-12-19",
+      "homeScore": 0,
+      "awayScore": 0,
+      "headToHead": {
+        "meetings": []
+      }
+    },
+    {
       "id": "2505912",
       "date": "2026-12-19",
       "dateLabel": "Sábado 19/12",
@@ -739,8 +757,8 @@
       ]
     }
   ],
-  "classificationMatchday": 18,
-  "standingsProvisional": false,
+  "classificationMatchday": 19,
+  "standingsProvisional": true,
   "standingsBaseUpdatedThrough": "2026-12-14",
   "teamStats": {
     "team_castellon_es": {
